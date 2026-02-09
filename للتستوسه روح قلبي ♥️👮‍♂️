@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Valentine ❤️</title>
+    <style>
+        body { margin: 0; background: #fff5f5; font-family: sans-serif; display: flex; justify-content: center; align-items: center; min-height: 100vh; text-align: center; }
+        #login-screen { background: white; padding: 30px; border-radius: 20px; box-shadow: 0 10px 25px rgba(255, 75, 110, 0.2); width: 80%; }
+        #main-content { display: none; padding: 20px; animation: fadeIn 2s; }
+        input { padding: 12px; border: 2px solid #ffb6c1; border-radius: 10px; margin-bottom: 15px; width: 80%; text-align: center; font-size: 16px; }
+        button { padding: 12px 30px; background: #ff4b6e; color: white; border: none; border-radius: 10px; cursor: pointer; font-weight: bold; }
+        img, video { width: 95%; max-width: 400px; border-radius: 15px; margin: 15px 0; box-shadow: 0 5px 15px rgba(0,0,0,0.1); }
+        h1 { color: #ff4b6e; }
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+    </style>
+</head>
+<body>
+    <div id="login-screen">
+        <h2>اكتبي الباسورد يا ست البنات 🌹</h2>
+        <input type="password" id="pass" placeholder="كلمة السر هنا...">
+        <br>
+        <button onclick="check()">دخول ❤️</button>
+    </div>
+
+    <div id="main-content">
+        <h1>كل سنة وإحنا مع بعض ❤️</h1>
+        <img src="IMG_9667.jpeg">
+        <img src="IMG_9737.jpeg">
+        <p>دايما بقولك اني بحبك بس دلوقت حبيت اعمل حاجه مختلفه اقولك فيها اني بموت فيك وتبقي ذكرة بينا علي طول ❤️❤️</p>
+        <video controls>
+            <source src="v14044g50000d4b74hvo..." type="video/mp4">
+        </video>
+    </div>
+
+    <script>
+        function check() {
+            var p = document.getElementById("pass").value;
+            if(p === "123") { // الباسورد هو 123 وتقدر تغيره
+                document.getElementById("login-screen").style.display = "none";
+                document.getElementById("main-content").style.display = "block";
+            } else { alert("الباسورد غلط.. حاولي تاني يا روحي ❤️"); }
+        }
+    </script>
+</body>
+</html>
